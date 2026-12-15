@@ -23,9 +23,11 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:soehne,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.4}
 a{color:inherit;text-decoration:none}
-.hero{background:radial-gradient(79.76% 79.76% at 50% 20.24%,#022c4b 0%,#00162b 100%);color:#fff;padding:28px 20px 96px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(79.76% 79.76% at 50% 20.24%,#022c4b 0%,#00162b 100%);color:#fff;padding:28px 20px 96px}
+.hero-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;pointer-events:none;user-select:none}
+.hero .wrap{position:relative;z-index:1}
 .wrap{max-width:860px;margin:0 auto}
-.wordmark{display:block;height:30px;width:auto;margin:0 0 44px}
+.wordmark{display:block;height:24px;width:132px;margin:0 0 44px}
 .logo{flex:none;width:56px;height:56px;margin-top:16px;border:1px solid #e1e4e8;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .logo img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .hero h1{margin:0 0 12px;font-size:40px;line-height:1.1;font-weight:700}
@@ -35,7 +37,7 @@ a{color:inherit;text-decoration:none}
 .btn:hover{background:var(--blue-dark)}
 .btn.light{background:#fff;color:#00162b}
 .btn.light:hover{background:#e8f1fa}
-.list{margin-top:-64px;padding:0 20px 40px}
+.list{position:relative;z-index:2;margin-top:-64px;padding:0 20px 40px}
 .card-head{background:#fff;border-radius:15px 15px 0 0;box-shadow:0 3px 5px rgba(0,0,0,.06),0 1px 5px rgba(0,0,0,.03);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .card-head h2{margin:0;font-size:20px;font-weight:500;display:flex;align-items:center;gap:10px}
 .pill{background:#eaecef;border-radius:4px;padding:0 8px;font-weight:500;font-size:16px}
@@ -66,7 +68,7 @@ a{color:inherit;text-decoration:none}
 .cta h2{margin:0 0 18px;font-size:26px;line-height:1.25;font-weight:700}
 .cta .alt{display:block;margin-top:16px;color:rgba(255,255,255,.85);font-size:15px;text-decoration:underline}
 @media (max-width:560px){
- .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.wordmark{height:26px;margin-bottom:34px}.logo{width:44px;height:44px;margin-top:20px}
+ .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.wordmark{margin-bottom:34px}.logo{width:44px;height:44px;margin-top:20px}
  .list{padding:0 12px 28px}.org{padding:16px 14px;gap:10px}.rank{width:18px}.name{font-size:17px}.score{width:76px;margin-top:20px}.score strong{font-size:21px}.score small{font-size:11px}
  .ribbon{top:10px;right:-36px;width:104px;font-size:10px}.card-head{padding:16px 14px}
 }
@@ -75,8 +77,9 @@ a{color:inherit;text-decoration:none}
 </head>
 <body>
 <header class="hero">
+  <img class="hero-bg" src="header-home.webp" alt="" width="1433" height="716" fetchpriority="high">
   <div class="wrap">
-    <img class="wordmark" src="repvue-white.png" alt="RepVue" height="30">
+    <img class="wordmark" src="repvue-white.png" alt="RepVue" width="132" height="24">
     <h1>The Quota Meter</h1>
     <p>% of reps hitting quota at 33 orgs hiring now, vs. the 42% median. Tap any org to see it on RepVue.</p>
     <a class="btn" href="https://www.repvue.com/sales-jobs" data-track="hero-sales-jobs">See open sales jobs</a>
