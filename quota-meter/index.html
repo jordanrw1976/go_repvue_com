@@ -25,7 +25,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:soehne,"Helvetic
 a{color:inherit;text-decoration:none}
 .hero{background:radial-gradient(79.76% 79.76% at 50% 20.24%,#022c4b 0%,#00162b 100%);color:#fff;padding:28px 20px 96px}
 .wrap{max-width:860px;margin:0 auto}
-.wordmark{font-weight:700;letter-spacing:.32em;font-size:20px;margin:0 0 44px;display:block}
+.wordmark{display:block;height:30px;width:auto;margin:0 0 44px}
+.logo{flex:none;width:56px;height:56px;margin-top:16px;border:1px solid #e1e4e8;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.logo img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .hero h1{margin:0 0 12px;font-size:40px;line-height:1.1;font-weight:700}
 .hero p{margin:0;max-width:34em;font-size:18px;line-height:1.45;color:rgba(255,255,255,.88)}
 .hero .btn{margin-top:26px}
@@ -64,7 +66,7 @@ a{color:inherit;text-decoration:none}
 .cta h2{margin:0 0 18px;font-size:26px;line-height:1.25;font-weight:700}
 .cta .alt{display:block;margin-top:16px;color:rgba(255,255,255,.85);font-size:15px;text-decoration:underline}
 @media (max-width:560px){
- .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.wordmark{margin-bottom:34px}
+ .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.wordmark{height:26px;margin-bottom:34px}.logo{width:44px;height:44px;margin-top:20px}
  .list{padding:0 12px 28px}.org{padding:16px 14px;gap:10px}.rank{width:18px}.name{font-size:17px}.score{width:76px;margin-top:20px}.score strong{font-size:21px}.score small{font-size:11px}
  .ribbon{top:10px;right:-36px;width:104px;font-size:10px}.card-head{padding:16px 14px}
 }
@@ -74,7 +76,7 @@ a{color:inherit;text-decoration:none}
 <body>
 <header class="hero">
   <div class="wrap">
-    <span class="wordmark">REPVUE</span>
+    <img class="wordmark" src="repvue-white.png" alt="RepVue" height="30">
     <h1>The Quota Meter</h1>
     <p>% of reps hitting quota at 33 orgs hiring now, vs. the 42% median. Tap any org to see it on RepVue.</p>
     <a class="btn" href="https://www.repvue.com/sales-jobs" data-track="hero-sales-jobs">See open sales jobs</a>
@@ -90,6 +92,7 @@ a{color:inherit;text-decoration:none}
     <div class="orgs">
 <a class="org up" href="https://www.repvue.com/companies/anthropic" data-track="company:anthropic">
   <span class="rank">1</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/lvwx9twb0epd2hvtjca256sk0sa1?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Anthropic<span class="star" aria-label="fewer than 40 ratings">*</span></span>
     <span class="bar" aria-hidden="true"><i style="width:83%"></i><b></b></span>
@@ -100,6 +103,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/harvey-ai" data-track="company:harvey-ai">
   <span class="rank">2</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mfac9fz5hc972f2id33gkagwmz2y?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Harvey</span>
     <span class="bar" aria-hidden="true"><i style="width:79%"></i><b></b></span>
@@ -110,6 +114,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/mistral-ai" data-track="company:mistral-ai">
   <span class="rank">3</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/pdpg4tuhn8zakrv6co87b5aar4sg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Mistral<span class="star" aria-label="fewer than 40 ratings">*</span></span>
     <span class="bar" aria-hidden="true"><i style="width:72%"></i><b></b></span>
@@ -120,6 +125,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/openai" data-track="company:openai">
   <span class="rank">4</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ef78vbcpbab7zuz0s8urbqgkzoii?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">OpenAI<span class="star" aria-label="fewer than 40 ratings">*</span></span>
     <span class="bar" aria-hidden="true"><i style="width:71%"></i><b></b></span>
@@ -130,6 +136,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Stripe" data-track="company:Stripe">
   <span class="rank">5</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/9y8spdq6c7dorc6gqvt8d3i3lktq?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Stripe</span>
     <span class="bar" aria-hidden="true"><i style="width:66%"></i><b></b></span>
@@ -140,6 +147,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Gongio" data-track="company:Gongio">
   <span class="rank">6</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/5a3qwiylwpgluv5cyz69jfznz6py?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Gong</span>
     <span class="bar" aria-hidden="true"><i style="width:56%"></i><b></b></span>
@@ -150,6 +158,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/GrafanaLabs" data-track="company:GrafanaLabs">
   <span class="rank">7</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ejardds7kjure1zcji2zlqvudea5?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Grafana</span>
     <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
@@ -160,6 +169,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Samsara" data-track="company:Samsara">
   <span class="rank">8</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/dt2i068b6p68gyx579fgup2ef20a?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Samsara</span>
     <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
@@ -170,6 +180,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Toast" data-track="company:Toast">
   <span class="rank">9</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mk81n48nmdy01xf8z8d41frui7ct?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Toast</span>
     <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
@@ -180,6 +191,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/decagon-ai" data-track="company:decagon-ai">
   <span class="rank">10</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/04ao1i6q6bu3eve6sceuenbi36jg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Decagon<span class="star" aria-label="fewer than 40 ratings">*</span></span>
     <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
@@ -190,6 +202,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Vanta" data-track="company:Vanta">
   <span class="rank">11</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/7b024le9m2arcaqfu7z3sgxfmtx6?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Vanta</span>
     <span class="bar" aria-hidden="true"><i style="width:50%"></i><b></b></span>
@@ -200,6 +213,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/AngiesList" data-track="company:AngiesList">
   <span class="rank">12</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/tsl8rvo0zua7od790ti778l0l2or?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Angi</span>
     <span class="bar" aria-hidden="true"><i style="width:48%"></i><b></b></span>
@@ -210,6 +224,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Box" data-track="company:Box">
   <span class="rank">13</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/buizvylkrc4mcef8pgra37ry72gn?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Box</span>
     <span class="bar" aria-hidden="true"><i style="width:47%"></i><b></b></span>
@@ -220,6 +235,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/MaintainX" data-track="company:MaintainX">
   <span class="rank">14</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/e09s0k49ye44shp11mbhe2poppcc?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">MaintainX</span>
     <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
@@ -230,6 +246,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Kong" data-track="company:Kong">
   <span class="rank">15</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/knwnk4unjh9p62oprevzvy1t9q9c?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Kong</span>
     <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
@@ -240,6 +257,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/GitLab" data-track="company:GitLab">
   <span class="rank">16</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/y4u719tntacy5pxmr0yjx1osrg2o?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">GitLab</span>
     <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
@@ -250,6 +268,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Apolloio" data-track="company:Apolloio">
   <span class="rank">17</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/tnry6in13083v1q9itclymshtwba?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Apollo.io</span>
     <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
@@ -260,6 +279,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Epicor" data-track="company:Epicor">
   <span class="rank">18</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/0tnal8bdafb6xu9gdjreayq8ebmh?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Epicor</span>
     <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
@@ -270,6 +290,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Tractian" data-track="company:Tractian">
   <span class="rank">19</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/c8qk0anbug5e7iutqfmvtaxrtirf?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Tractian</span>
     <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
@@ -280,6 +301,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Klaviyo" data-track="company:Klaviyo">
   <span class="rank">20</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mitl5318aotqmlp47b33rtstx2jg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Klaviyo</span>
     <span class="bar" aria-hidden="true"><i style="width:43%"></i><b></b></span>
@@ -290,6 +312,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Procore" data-track="company:Procore">
   <span class="rank">21</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/8z87ht4dt8kcwqd5krg3qmdpra7v?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Procore</span>
     <span class="bar" aria-hidden="true"><i style="width:43%"></i><b></b></span>
@@ -300,6 +323,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org up" href="https://www.repvue.com/companies/Clio" data-track="company:Clio">
   <span class="rank">22</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/1y7iolm18t2m24bq8y8ajfjubjxv?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Clio</span>
     <span class="bar" aria-hidden="true"><i style="width:42%"></i><b></b></span>
@@ -311,6 +335,7 @@ a{color:inherit;text-decoration:none}
 <div class="median-divider" role="separator"><span>Median: 42%</span></div>
 <a class="org down" href="https://www.repvue.com/companies/Glean2" data-track="company:Glean2">
   <span class="rank">23</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/jvwr4haouendl0v6j2rivkfk8n3c?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Glean</span>
     <span class="bar" aria-hidden="true"><i style="width:41%"></i><b></b></span>
@@ -321,6 +346,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Motive" data-track="company:Motive">
   <span class="rank">24</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/08321y6oboes0zcladcw498sv7vu?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Motive</span>
     <span class="bar" aria-hidden="true"><i style="width:40%"></i><b></b></span>
@@ -331,6 +357,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Fortinet" data-track="company:Fortinet">
   <span class="rank">25</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/hv56xuerc6q7hh65ytnpkpoeedzx?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Fortinet</span>
     <span class="bar" aria-hidden="true"><i style="width:40%"></i><b></b></span>
@@ -341,6 +368,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Fleetio" data-track="company:Fleetio">
   <span class="rank">26</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/slubvdfzs877mokcxujh6num9pvb?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Fleetio</span>
     <span class="bar" aria-hidden="true"><i style="width:39%"></i><b></b></span>
@@ -351,6 +379,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Palantir" data-track="company:Palantir">
   <span class="rank">27</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ufuwlt6t004oauef13edp3j0aata?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Palantir</span>
     <span class="bar" aria-hidden="true"><i style="width:35%"></i><b></b></span>
@@ -361,6 +390,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Paychex" data-track="company:Paychex">
   <span class="rank">28</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/zvtyqkpp05gnov5y6f6ldqh4e9va?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Paychex</span>
     <span class="bar" aria-hidden="true"><i style="width:33%"></i><b></b></span>
@@ -371,6 +401,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/genesys" data-track="company:genesys">
   <span class="rank">29</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/9y0t0a47r44eqxn7lrdr2d8xf747?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Genesys</span>
     <span class="bar" aria-hidden="true"><i style="width:33%"></i><b></b></span>
@@ -381,6 +412,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/NAVEX" data-track="company:NAVEX">
   <span class="rank">30</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/48ghv4a6bdt4apvz5yim8yey5ids?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">NAVEX</span>
     <span class="bar" aria-hidden="true"><i style="width:32%"></i><b></b></span>
@@ -391,6 +423,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/LucidSoftware" data-track="company:LucidSoftware">
   <span class="rank">31</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/y2pg27a49o278vix7puwjw9iq380?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Lucid</span>
     <span class="bar" aria-hidden="true"><i style="width:30%"></i><b></b></span>
@@ -401,6 +434,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/Datadog" data-track="company:Datadog">
   <span class="rank">32</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/1o2j60jq7zlfwfwh5j9pk3r0swpq?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Datadog</span>
     <span class="bar" aria-hidden="true"><i style="width:27%"></i><b></b></span>
@@ -411,6 +445,7 @@ a{color:inherit;text-decoration:none}
 </a>
 <a class="org down" href="https://www.repvue.com/companies/1password" data-track="company:1password">
   <span class="rank">33</span>
+  <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/7k2p9f7sbj443tdfjby85st6l5er?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">1Password</span>
     <span class="bar" aria-hidden="true"><i style="width:21%"></i><b></b></span>
