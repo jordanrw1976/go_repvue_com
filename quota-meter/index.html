@@ -47,8 +47,7 @@ a{color:inherit;text-decoration:none}
 .name{font-size:19px;font-weight:500;line-height:1.2}
 .star{color:var(--muted);margin-left:2px}
 .bar{position:relative;display:block;height:10px;background:var(--track);border-radius:5px;max-width:420px}
-.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--bar-up)}
-.down .bar i{background:var(--bar-down)}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background-image:linear-gradient(90deg,#d9473f 0%,#f0a93e 50%,#2e9e6b 100%);background-size:calc(10000% / var(--w)) 100%;background-repeat:no-repeat}
 .bar b{position:absolute;left:42%;top:-4px;bottom:-4px;width:2px;background:var(--ink);opacity:.55;border-radius:1px}
 .go{color:var(--blue);font-size:14px;font-weight:500}
 .org:hover .go{text-decoration:underline}
@@ -56,8 +55,6 @@ a{color:inherit;text-decoration:none}
 .score strong{display:block;color:var(--blue);font-size:25px;font-weight:700;line-height:1.1}
 .score small{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
 .ribbon{position:absolute;top:13px;right:-31px;width:112px;transform:rotate(45deg);background:var(--green);color:#fff;font-size:11px;font-weight:500;letter-spacing:.04em;text-align:center;padding:3px 0}
-.median-divider{position:relative;margin:0;padding:14px 20px;text-align:center;background:#fff;border-top:2px solid var(--ink);border-bottom:0}
-.median-divider span{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--ink)}
 .notes{background:#fff;border-radius:0 0 15px 15px;padding:18px 20px 22px;color:var(--muted);font-size:13px;line-height:1.55;box-shadow:0 3px 6px rgba(0,0,0,.04)}
 .notes p{margin:0 0 4px}
 .cta{background:#0e2a47;color:#fff;text-align:center;padding:40px 20px 44px}
@@ -93,7 +90,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/lvwx9twb0epd2hvtjca256sk0sa1?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Anthropic<span class="star" aria-label="fewer than 40 ratings">*</span></span>
-    <span class="bar" aria-hidden="true"><i style="width:83%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:83%;--w:83"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>83%</strong><small>hit quota</small></span>
@@ -104,7 +101,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mfac9fz5hc972f2id33gkagwmz2y?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Harvey</span>
-    <span class="bar" aria-hidden="true"><i style="width:79%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:79%;--w:79"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>79%</strong><small>hit quota</small></span>
@@ -115,7 +112,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/pdpg4tuhn8zakrv6co87b5aar4sg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Mistral<span class="star" aria-label="fewer than 40 ratings">*</span></span>
-    <span class="bar" aria-hidden="true"><i style="width:72%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:72%;--w:72"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>72%</strong><small>hit quota</small></span>
@@ -126,7 +123,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ef78vbcpbab7zuz0s8urbqgkzoii?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">OpenAI<span class="star" aria-label="fewer than 40 ratings">*</span></span>
-    <span class="bar" aria-hidden="true"><i style="width:71%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:71%;--w:71"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>71%</strong><small>hit quota</small></span>
@@ -137,7 +134,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/9y8spdq6c7dorc6gqvt8d3i3lktq?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Stripe</span>
-    <span class="bar" aria-hidden="true"><i style="width:66%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:66%;--w:66"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>66%</strong><small>hit quota</small></span>
@@ -148,7 +145,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/5a3qwiylwpgluv5cyz69jfznz6py?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" decoding="async"></span>
   <span class="main">
     <span class="name">Gong</span>
-    <span class="bar" aria-hidden="true"><i style="width:56%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:56%;--w:56"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>56%</strong><small>hit quota</small></span>
@@ -159,7 +156,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ejardds7kjure1zcji2zlqvudea5?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Grafana</span>
-    <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:55%;--w:55"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>55%</strong><small>hit quota</small></span>
@@ -170,7 +167,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/dt2i068b6p68gyx579fgup2ef20a?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Samsara</span>
-    <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:55%;--w:55"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>55%</strong><small>hit quota</small></span>
@@ -181,7 +178,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mk81n48nmdy01xf8z8d41frui7ct?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Toast</span>
-    <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:55%;--w:55"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>55%</strong><small>hit quota</small></span>
@@ -192,7 +189,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/04ao1i6q6bu3eve6sceuenbi36jg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Decagon<span class="star" aria-label="fewer than 40 ratings">*</span></span>
-    <span class="bar" aria-hidden="true"><i style="width:55%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:55%;--w:55"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>55%</strong><small>hit quota</small></span>
@@ -203,7 +200,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/7b024le9m2arcaqfu7z3sgxfmtx6?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Vanta</span>
-    <span class="bar" aria-hidden="true"><i style="width:50%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:50%;--w:50"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>50%</strong><small>hit quota</small></span>
@@ -214,7 +211,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/tsl8rvo0zua7od790ti778l0l2or?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Angi</span>
-    <span class="bar" aria-hidden="true"><i style="width:48%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:48%;--w:48"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>48%</strong><small>hit quota</small></span>
@@ -225,7 +222,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/buizvylkrc4mcef8pgra37ry72gn?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Box</span>
-    <span class="bar" aria-hidden="true"><i style="width:47%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:47%;--w:47"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>47%</strong><small>hit quota</small></span>
@@ -236,7 +233,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/e09s0k49ye44shp11mbhe2poppcc?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">MaintainX</span>
-    <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:46%;--w:46"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>46%</strong><small>hit quota</small></span>
@@ -247,7 +244,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/knwnk4unjh9p62oprevzvy1t9q9c?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Kong</span>
-    <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:46%;--w:46"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>46%</strong><small>hit quota</small></span>
@@ -258,7 +255,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/y4u719tntacy5pxmr0yjx1osrg2o?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">GitLab</span>
-    <span class="bar" aria-hidden="true"><i style="width:46%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:46%;--w:46"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>46%</strong><small>hit quota</small></span>
@@ -269,7 +266,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/tnry6in13083v1q9itclymshtwba?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Apollo.io</span>
-    <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:45%;--w:45"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>45%</strong><small>hit quota</small></span>
@@ -280,7 +277,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/0tnal8bdafb6xu9gdjreayq8ebmh?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Epicor</span>
-    <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:45%;--w:45"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>45%</strong><small>hit quota</small></span>
@@ -291,7 +288,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/c8qk0anbug5e7iutqfmvtaxrtirf?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Tractian</span>
-    <span class="bar" aria-hidden="true"><i style="width:45%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:45%;--w:45"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>45%</strong><small>hit quota</small></span>
@@ -302,7 +299,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/mitl5318aotqmlp47b33rtstx2jg?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Klaviyo</span>
-    <span class="bar" aria-hidden="true"><i style="width:43%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:43%;--w:43"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>43%</strong><small>hit quota</small></span>
@@ -313,7 +310,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/8z87ht4dt8kcwqd5krg3qmdpra7v?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Procore</span>
-    <span class="bar" aria-hidden="true"><i style="width:43%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:43%;--w:43"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>43%</strong><small>hit quota</small></span>
@@ -324,19 +321,18 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/1y7iolm18t2m24bq8y8ajfjubjxv?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Clio</span>
-    <span class="bar" aria-hidden="true"><i style="width:42%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:42%;--w:42"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>42%</strong><small>hit quota</small></span>
   <span class="ribbon" aria-hidden="true">HIRING</span>
 </a>
-<div class="median-divider" role="separator"><span>Median Quota Attainment: 42%</span></div>
 <a class="org down" href="https://www.repvue.com/companies/Glean2" data-track="company:Glean2">
   <span class="rank">23</span>
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/jvwr4haouendl0v6j2rivkfk8n3c?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Glean</span>
-    <span class="bar" aria-hidden="true"><i style="width:41%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:41%;--w:41"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>41%</strong><small>hit quota</small></span>
@@ -347,7 +343,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/08321y6oboes0zcladcw498sv7vu?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Motive</span>
-    <span class="bar" aria-hidden="true"><i style="width:40%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:40%;--w:40"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>40%</strong><small>hit quota</small></span>
@@ -358,7 +354,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/hv56xuerc6q7hh65ytnpkpoeedzx?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Fortinet</span>
-    <span class="bar" aria-hidden="true"><i style="width:40%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:40%;--w:40"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>40%</strong><small>hit quota</small></span>
@@ -369,7 +365,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/slubvdfzs877mokcxujh6num9pvb?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Fleetio</span>
-    <span class="bar" aria-hidden="true"><i style="width:39%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:39%;--w:39"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>39%</strong><small>hit quota</small></span>
@@ -380,7 +376,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/ufuwlt6t004oauef13edp3j0aata?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Palantir</span>
-    <span class="bar" aria-hidden="true"><i style="width:35%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:35%;--w:35"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>35%</strong><small>hit quota</small></span>
@@ -391,7 +387,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/zvtyqkpp05gnov5y6f6ldqh4e9va?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Paychex</span>
-    <span class="bar" aria-hidden="true"><i style="width:33%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:33%;--w:33"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>33%</strong><small>hit quota</small></span>
@@ -402,7 +398,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/9y0t0a47r44eqxn7lrdr2d8xf747?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Genesys</span>
-    <span class="bar" aria-hidden="true"><i style="width:33%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:33%;--w:33"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>33%</strong><small>hit quota</small></span>
@@ -413,7 +409,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/48ghv4a6bdt4apvz5yim8yey5ids?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">NAVEX</span>
-    <span class="bar" aria-hidden="true"><i style="width:32%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:32%;--w:32"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>32%</strong><small>hit quota</small></span>
@@ -424,7 +420,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/y2pg27a49o278vix7puwjw9iq380?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Lucid</span>
-    <span class="bar" aria-hidden="true"><i style="width:30%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:30%;--w:30"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>30%</strong><small>hit quota</small></span>
@@ -435,7 +431,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/1o2j60jq7zlfwfwh5j9pk3r0swpq?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">Datadog</span>
-    <span class="bar" aria-hidden="true"><i style="width:27%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:27%;--w:27"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>27%</strong><small>hit quota</small></span>
@@ -446,7 +442,7 @@ a{color:inherit;text-decoration:none}
   <span class="logo"><img src="https://ik.imagekit.io/nzy3aotss/repvue-production/7k2p9f7sbj443tdfjby85st6l5er?tr=w-120,q-80,c-at_max,f-auto" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
   <span class="main">
     <span class="name">1Password</span>
-    <span class="bar" aria-hidden="true"><i style="width:21%"></i><b></b></span>
+    <span class="bar" aria-hidden="true"><i style="width:21%;--w:21"></i><b></b></span>
     <span class="go">View full profile <span aria-hidden="true">&rarr;</span></span>
   </span>
   <span class="score"><strong>21%</strong><small>hit quota</small></span>
