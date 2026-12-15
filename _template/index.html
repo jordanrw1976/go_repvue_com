@@ -8,5 +8,25 @@
 <body>
   <h1>PAGE HEADLINE</h1>
   <p>Copy a folder like this one to add a landing page at go.repvue.com/your-slug</p>
+
+  <!-- Every button or link you want counted gets data-track="short-name" -->
+  <p><a href="https://www.repvue.com/rating/step1" data-track="rate-your-company">Rate your company</a></p>
+
+  <!-- Mixpanel (User Production project). Keep this block on every page. -->
+  <script src="https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js"></script>
+  <script>
+    mixpanel.init("__MIXPANEL_TOKEN__", { track_pageview: false, cross_subdomain_cookie: true });
+    mixpanel.track_pageview({ site: "go.repvue.com", landing_page: location.pathname });
+    document.addEventListener("click", function (e) {
+      var el = e.target.closest("[data-track]");
+      if (!el) return;
+      mixpanel.track("Landing CTA Click", {
+        site: "go.repvue.com",
+        landing_page: location.pathname,
+        cta: el.getAttribute("data-track"),
+        href: el.getAttribute("href") || null
+      }, { transport: "sendBeacon" });
+    });
+  </script>
 </body>
 </html>
