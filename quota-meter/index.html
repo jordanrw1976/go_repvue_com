@@ -33,6 +33,10 @@ a{color:inherit;text-decoration:none}
 .logo img{display:block;max-width:100%;max-height:100%;object-fit:contain}
 .hero h1{margin:0 0 12px;font-size:40px;line-height:1.1;font-weight:700}
 .hero p{margin:0;max-width:34em;font-size:18px;line-height:1.45;color:rgba(255,255,255,.88)}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:40px}
+.topbar .wordmark{margin-bottom:0}
+.btn{display:inline-block;box-sizing:border-box;max-width:260px;background:#0077cc;color:#fff;border:1px solid #0077cc;border-radius:6px;padding:11px 16px;font-size:16px;font-weight:500;line-height:1.3;text-align:center;text-decoration:none}
+.btn:hover{background:#0066b3;border-color:#0066b3}
 .hero .lead{margin-top:12px;font-weight:500;color:#fff}
 .list{position:relative;z-index:2;margin-top:-64px;padding:0 20px 40px}
 .card-head{background:#fff;border-radius:15px 15px 0 0;box-shadow:0 3px 5px rgba(0,0,0,.06),0 1px 5px rgba(0,0,0,.03);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -61,7 +65,7 @@ a{color:inherit;text-decoration:none}
 .cta h2{margin:0 0 18px;font-size:26px;line-height:1.25;font-weight:700}
 .cta .alt{display:block;margin-top:16px;color:rgba(255,255,255,.85);font-size:15px;text-decoration:underline}
 @media (max-width:560px){
- .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.wordmark{margin-bottom:34px}.logo{width:44px;height:44px;margin-top:20px}
+ .hero{padding:22px 16px 88px}.hero h1{font-size:34px}.hero p{font-size:17px}.topbar{margin-bottom:28px}.btn{max-width:170px;padding:8px 12px;font-size:13px}.logo{width:44px;height:44px;margin-top:20px}
  .list{padding:0 12px 28px}.org{padding:16px 14px;gap:10px}.rank{width:18px}.name{font-size:17px}.score{width:76px;margin-top:20px}.score strong{font-size:21px}.score small{font-size:11px}
  .ribbon{top:10px;right:-36px;width:104px;font-size:10px}.card-head{padding:16px 14px}
 }
@@ -72,7 +76,10 @@ a{color:inherit;text-decoration:none}
 <header class="hero">
   <img class="hero-bg" src="/quota-meter/header-home.webp" alt="" width="1433" height="716" fetchpriority="high">
   <div class="wrap">
-    <img class="wordmark" src="/quota-meter/repvue-white.png" alt="RepVue" width="132" height="24">
+    <div class="topbar">
+      <img class="wordmark" src="/quota-meter/repvue-white.png" alt="RepVue" width="132" height="24">
+      <a class="btn" href="https://www.repvue.com/rating/re-rate" data-track="top-leave-rating">Leave a Rating to see this data for over 16K orgs</a>
+    </div>
     <h1>The Quota Meter</h1>
     <p>% of reps hitting quota at 33 hot orgs hiring now.</p>
     <p class="lead">Leave a rating of your current org to access all the data</p>
